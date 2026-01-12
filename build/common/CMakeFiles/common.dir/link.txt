@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcommon.a CMakeFiles/common.dir/Shader.cpp.o CMakeFiles/common.dir/Texture.cpp.o CMakeFiles/common.dir/Input.cpp.o CMakeFiles/common.dir/Trackball.cpp.o CMakeFiles/common.dir/Mesh.cpp.o CMakeFiles/common.dir/Model.cpp.o
+/usr/bin/ranlib libcommon.a
